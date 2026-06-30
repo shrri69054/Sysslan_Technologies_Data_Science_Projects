@@ -1,0 +1,12 @@
+Total records: 231
+Total columns: 8
+
+Columns:
+Train_ID                 int64
+Train_Name                 str
+Source_Station             str
+Destination_Station        str
+Distance_km            float64
+Number_of_Stops        float64
+Departure_Time             str
+Arrival_Time               str

@@ -1,0 +1,173 @@
+Route,mean,min,max,count
+Kanpur Central -> Howrah Jn,1409.0,1409,1409,1
+Mumbai Central -> Ahmedabad Jn,1380.0,1380,1380,1
+Hyderabad Deccan -> Bengaluru City,1366.0,1366,1366,1
+Patna Jn -> Jaipur Jn,1341.0,1333,1349,2
+Howrah Jn -> Amritsar Jn,1320.0,1320,1320,1
+Ahmedabad Jn -> Howrah Jn,1265.0,1265,1265,1
+Varanasi Jn -> Ahmedabad Jn,1255.0,1255,1255,1
+Patna Jn -> Guwahati,1237.0,1237,1237,1
+Lucknow Nr -> Vijayawada Jn,1211.0,1211,1211,1
+Jaipur Jn -> Nagpur Jn,1203.0,1203,1203,1
+Patna Jn -> Kanpur Central,1200.0,1200,1200,1
+Jaipur Jn -> Mumbai Central,1180.0,1180,1180,1
+Mumbai Central -> Nagpur Jn,1165.0,1165,1165,1
+Varanasi Jn -> Coimbatore Jn,1163.0,1163,1163,1
+Varanasi Jn -> New Delhi,1154.0,1154,1154,1
+Varanasi Jn -> Surat,1138.0,995,1281,2
+Ahmedabad Jn -> Nagpur Jn,1137.0,1137,1137,1
+Guwahati -> Coimbatore Jn,1122.0,1122,1122,1
+Bengaluru City -> Bhopal Jn,1103.5,1036,1171,2
+Surat -> Mumbai Central,1094.0,1094,1094,1
+Hyderabad Deccan -> Mumbai Central,1092.0,1002,1272,3
+Amritsar Jn -> Jaipur Jn,1086.0,1086,1086,1
+Lucknow Nr -> Patna Jn,1079.0,1079,1079,1
+Coimbatore Jn -> New Delhi,1078.0,1078,1078,1
+Pune Jn -> Surat,1071.0,1071,1071,1
+Coimbatore Jn -> Bhopal Jn,1067.0,1067,1067,1
+Varanasi Jn -> Chennai Central,1044.5,664,1425,2
+Nagpur Jn -> Patna Jn,1014.0,1014,1014,1
+Bhopal Jn -> Chennai Central,1006.0,1006,1006,1
+Jaipur Jn -> Vijayawada Jn,993.0,993,993,1
+Patna Jn -> Howrah Jn,979.0,979,979,1
+Mumbai Central -> Bhopal Jn,976.0,976,976,1
+Hyderabad Deccan -> Ahmedabad Jn,976.0,787,1165,2
+Coimbatore Jn -> Surat,971.0,971,971,1
+Jaipur Jn -> Coimbatore Jn,958.0,758,1158,2
+Hyderabad Deccan -> Varanasi Jn,947.0,947,947,1
+Ahmedabad Jn -> Amritsar Jn,935.0,935,935,1
+Pune Jn -> Patna Jn,925.0,857,993,2
+Jaipur Jn -> Hyderabad Deccan,925.0,925,925,1
+Varanasi Jn -> Mumbai Central,922.5,424,1421,2
+Nagpur Jn -> Surat,921.0,921,921,1
+Guwahati -> Bhopal Jn,919.0,919,919,1
+Kanpur Central -> Chennai Central,918.0,918,918,1
+Howrah Jn -> New Delhi,915.0,915,915,1
+Hyderabad Deccan -> Lucknow Nr,906.0,674,1138,2
+Bengaluru City -> Lucknow Nr,905.0,905,905,1
+Patna Jn -> Mumbai Central,903.0,903,903,1
+Bengaluru City -> Vijayawada Jn,897.0,897,897,1
+Surat -> Ahmedabad Jn,892.5,880,905,2
+Pune Jn -> Lucknow Nr,877.0,877,877,1
+Coimbatore Jn -> Varanasi Jn,864.0,864,864,1
+Jaipur Jn -> Amritsar Jn,857.0,857,857,1
+Surat -> New Delhi,854.5,470,1239,2
+Varanasi Jn -> Pune Jn,850.0,850,850,1
+Jaipur Jn -> Bhopal Jn,844.6666666666666,609,1218,3
+New Delhi -> Jaipur Jn,841.5,747,936,2
+Bengaluru City -> Pune Jn,840.5,299,1382,2
+Coimbatore Jn -> Howrah Jn,835.0,835,835,1
+Nagpur Jn -> Ahmedabad Jn,834.5,621,1048,2
+Bhopal Jn -> Mumbai Central,834.0,834,834,1
+Lucknow Nr -> Kanpur Central,832.0,832,832,1
+Guwahati -> Jaipur Jn,821.0,821,821,1
+Nagpur Jn -> Pune Jn,816.5,720,913,2
+Pune Jn -> Nagpur Jn,813.0,813,813,1
+Jaipur Jn -> Varanasi Jn,799.5,645,954,2
+Mumbai Central -> Jaipur Jn,785.0,785,785,1
+Amritsar Jn -> Surat,780.0,780,780,1
+Nagpur Jn -> Chennai Central,776.0,776,776,1
+Surat -> Chennai Central,771.0,771,771,1
+Bengaluru City -> Kanpur Central,771.0,771,771,1
+Bhopal Jn -> Varanasi Jn,770.0,770,770,1
+Chennai Central -> Kanpur Central,768.0,768,768,1
+Lucknow Nr -> Bhopal Jn,766.0,766,766,1
+Kanpur Central -> Hyderabad Deccan,765.0,758,772,2
+Lucknow Nr -> Jaipur Jn,759.0,759,759,1
+Jaipur Jn -> Surat,758.0,758,758,1
+Nagpur Jn -> Vijayawada Jn,752.0,752,752,1
+Bhopal Jn -> Ahmedabad Jn,739.3333333333334,192,1224,3
+Chennai Central -> Howrah Jn,739.0,739,739,1
+Kanpur Central -> Jaipur Jn,736.0,736,736,1
+Lucknow Nr -> Varanasi Jn,724.6666666666666,563,1017,3
+Amritsar Jn -> Howrah Jn,722.0,722,722,1
+Amritsar Jn -> Pune Jn,720.0,720,720,1
+Coimbatore Jn -> Nagpur Jn,718.0,718,718,1
+Hyderabad Deccan -> Kanpur Central,718.0,295,1061,3
+Howrah Jn -> Jaipur Jn,718.0,718,718,1
+Ahmedabad Jn -> Pune Jn,716.0,716,716,1
+Chennai Central -> Coimbatore Jn,709.5,690,729,2
+Pune Jn -> Hyderabad Deccan,697.5,142,1253,2
+Lucknow Nr -> Howrah Jn,692.0,692,692,1
+Nagpur Jn -> Howrah Jn,690.0,690,690,1
+Ahmedabad Jn -> Bengaluru City,688.0,688,688,1
+Kanpur Central -> Ahmedabad Jn,675.0,675,675,1
+Jaipur Jn -> New Delhi,673.0,673,673,1
+Patna Jn -> Chennai Central,668.0,668,668,1
+New Delhi -> Surat,662.0,662,662,1
+Vijayawada Jn -> New Delhi,662.0,248,1076,2
+Pune Jn -> Coimbatore Jn,654.0,654,654,1
+Surat -> Varanasi Jn,649.0,649,649,1
+Chennai Central -> Vijayawada Jn,646.0,646,646,1
+Chennai Central -> Bengaluru City,645.0,645,645,1
+Surat -> Patna Jn,638.0,638,638,1
+New Delhi -> Bengaluru City,634.0,198,1070,2
+Vijayawada Jn -> Lucknow Nr,620.0,427,813,2
+Amritsar Jn -> Hyderabad Deccan,619.0,619,619,1
+Hyderabad Deccan -> Howrah Jn,615.0,615,615,1
+Pune Jn -> Guwahati,614.5,508,721,2
+New Delhi -> Varanasi Jn,604.0,604,604,1
+Coimbatore Jn -> Patna Jn,599.5,317,882,2
+Nagpur Jn -> Hyderabad Deccan,593.0,593,593,1
+Mumbai Central -> Vijayawada Jn,592.0,592,592,1
+Amritsar Jn -> Nagpur Jn,588.5,493,684,2
+Coimbatore Jn -> Guwahati,559.0,559,559,1
+Mumbai Central -> Hyderabad Deccan,536.0,536,536,1
+New Delhi -> Guwahati,534.0,534,534,1
+Bhopal Jn -> Amritsar Jn,522.0,522,522,1
+Guwahati -> Nagpur Jn,515.0,444,603,3
+Howrah Jn -> Guwahati,502.0,502,502,1
+Jaipur Jn -> Howrah Jn,501.0,501,501,1
+New Delhi -> Pune Jn,499.0,499,499,1
+Surat -> Bengaluru City,495.0,453,537,2
+Kanpur Central -> Lucknow Nr,491.0,491,491,1
+Mumbai Central -> Coimbatore Jn,486.0,486,486,1
+Bengaluru City -> Chennai Central,481.0,481,481,1
+Pune Jn -> Howrah Jn,480.0,480,480,1
+Coimbatore Jn -> Chennai Central,469.0,469,469,1
+Hyderabad Deccan -> Bhopal Jn,464.0,464,464,1
+Howrah Jn -> Chennai Central,453.0,108,798,2
+Jaipur Jn -> Pune Jn,451.0,451,451,1
+Amritsar Jn -> Bengaluru City,449.0,449,449,1
+Bengaluru City -> Patna Jn,432.0,432,432,1
+Pune Jn -> Bengaluru City,431.0,431,431,1
+Guwahati -> Howrah Jn,427.0,427,427,1
+Mumbai Central -> Amritsar Jn,417.0,417,417,1
+Vijayawada Jn -> Hyderabad Deccan,402.0,402,402,1
+Nagpur Jn -> Guwahati,399.0,399,399,1
+Hyderabad Deccan -> Pune Jn,399.0,399,399,1
+Bhopal Jn -> Surat,390.0,390,390,1
+Hyderabad Deccan -> Chennai Central,387.0,387,387,1
+Hyderabad Deccan -> Jaipur Jn,386.0,386,386,1
+Chennai Central -> Ahmedabad Jn,381.0,381,381,1
+Guwahati -> Ahmedabad Jn,372.0,372,372,1
+Nagpur Jn -> Kanpur Central,372.0,372,372,1
+Chennai Central -> Bhopal Jn,345.0,345,345,1
+Varanasi Jn -> Nagpur Jn,332.0,332,332,1
+Howrah Jn -> Ahmedabad Jn,324.0,324,324,1
+Jaipur Jn -> Bengaluru City,318.0,318,318,1
+Ahmedabad Jn -> Hyderabad Deccan,314.0,314,314,1
+Mumbai Central -> Chennai Central,301.0,301,301,1
+Chennai Central -> Varanasi Jn,297.0,297,297,1
+Howrah Jn -> Bengaluru City,297.0,221,373,2
+Chennai Central -> Surat,287.0,287,287,1
+Kanpur Central -> Pune Jn,271.0,271,271,1
+Pune Jn -> Kanpur Central,266.0,249,283,2
+Bengaluru City -> Guwahati,266.0,266,266,1
+Surat -> Howrah Jn,264.0,264,264,1
+Howrah Jn -> Vijayawada Jn,264.0,264,264,1
+Kanpur Central -> Coimbatore Jn,255.0,255,255,1
+Howrah Jn -> Coimbatore Jn,219.0,219,219,1
+Varanasi Jn -> Guwahati,202.0,202,202,1
+Guwahati -> Pune Jn,194.0,194,194,1
+Ahmedabad Jn -> Mumbai Central,193.0,193,193,1
+Kanpur Central -> New Delhi,193.0,193,193,1
+Nagpur Jn -> New Delhi,183.0,183,183,1
+Hyderabad Deccan -> Surat,181.0,181,181,1
+Hyderabad Deccan -> Guwahati,166.0,166,166,1
+Patna Jn -> Pune Jn,165.0,165,165,1
+Kanpur Central -> Guwahati,121.0,121,121,1
+Vijayawada Jn -> Surat,102.0,102,102,1
+Ahmedabad Jn -> Patna Jn,71.0,71,71,1
+Vijayawada Jn -> Howrah Jn,60.0,60,60,1
+New Delhi -> Lucknow Nr,54.0,54,54,1

@@ -1,0 +1,13 @@
+Missing values per column:
+Train_ID                0
+Train_Name              0
+Source_Station          0
+Destination_Station     0
+Distance_km            10
+Number_of_Stops         8
+Departure_Time          0
+Arrival_Time            8
+
+Negative distance values: 3
+Inconsistent station text entries: 22
+Duplicate rows: 11

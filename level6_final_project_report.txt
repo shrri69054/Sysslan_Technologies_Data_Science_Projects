@@ -1,0 +1,33 @@
+
+SYSSLAN IT SOLUTIONS — FINAL DATA SCIENCE PROJECT REPORT
+==========================================================
+Title: Train Route Analysis and Journey Time Prediction
+
+Dataset: 213 cleaned train journey records
+Features used: ['Distance_km', 'Number_of_Stops']
+Target variable: Journey_Duration_min
+
+Model: Linear Regression (scikit-learn)
+Train/Test split: 170 / 43 records
+
+Performance on held-out test set:
+  MAE  : 85.34 minutes
+  RMSE : 126.88 minutes
+  R^2  : 0.818
+
+Model Equation:
+  Journey_Duration_min = 122.42
+                          + (0.7994 * Distance_km)
+                          + (-13.9124 * Number_of_Stops)
+
+Example System Predictions:
+  Distance=500 km, Stops=6 -> Predicted Duration=438.7 min (7.3 hrs)
+  Distance=1200 km, Stops=14 -> Predicted Duration=887.0 min (14.8 hrs)
+  Distance=250 km, Stops=3 -> Predicted Duration=280.5 min (4.7 hrs)
+
+Conclusion:
+The end-to-end pipeline (data cleaning -> exploration -> visualization ->
+modeling) produces a working Linear Regression system capable of
+estimating train journey duration from distance and stop count, with
+errors visualized via the actual-vs-predicted scatter plot
+(level6_actual_vs_predicted.png).

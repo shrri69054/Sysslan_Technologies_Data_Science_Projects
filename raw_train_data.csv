@@ -1,0 +1,232 @@
+Train_ID,Train_Name,Source_Station,Destination_Station,Distance_km,Number_of_Stops,Departure_Time,Arrival_Time
+10141,Duronto Express 141,PATNA JN  ,Guwahati,1346.0,21.0,03:05,23:42
+10091,Shatabdi Express 091,Kanpur Central,Howrah Jn,1329.0,15.0,12:15 AM,11:44 PM
+10157,Rajdhani Express 157,Ahmedabad Jn,Amritsar Jn,1273.0,10.0,6:50 PM,10:25 AM
+10088,Superfast Express 088,Lucknow NR,Patna Jn,1580.0,11.0,9:50 PM,3:49 PM
+10117,Superfast Express 117,Hyderabad Deccan,Ahmedabad Jn,825.0,12.0,23:15,12:22
+10007,Garib Rath 007,Bhopal Jn,Mumbai Central,833.0,10.0,11:40 PM,1:34 PM
+10219,Jan Shatabdi 219,Bengaluru City,Chennai Central,521.0,4.0,10:00,18:01
+10173,Sampark Kranti 173,Howrah Jn,Chennai Central,1180.0,9.0,16.50,06.08
+10052,Shatabdi Express 052,Howrah Jn,Bengaluru City,251.0,2.0,4:00 PM,7:41 PM
+10211,Rajdhani Express 211,Mumbai Central,Chennai Central,377.0,3.0,8:20 PM,1:21 AM
+10004,Intercity Express 004,Mumbai Central,Hyderabad Deccan,742.0,6.0,9:30 AM,6:26 PM
+10085,Intercity Express 085,Bhopal Jn,Amritsar Jn,666.0,10.0,7:05 AM,3:47 PM
+10214,Jan Shatabdi 214,Hyderabad Deccan,Jaipur Jn,455.0,5.0,12:55 AM,7:21 AM
+10039,Humsafar Express 039,Surat,Howrah Jn,253.0,2.0,06:10,10:34
+10043,Rajdhani Express 043,Vijayawada Jn,Lucknow NR,462.0,7.0,10:25 AM,5:32 PM
+10038,Shatabdi Express 038,Vijayawada Jn,Lucknow NR,1000.0,8.0,12.45,02.18
+10049,Superfast Express 049,Hyderabad Deccan,Guwahati,178.0,2.0,5:20 PM,8:06 PM
+10102,Rajdhani Express 102,Nagpur Jn,New Delhi,1492.0,22.0,05:20,08:23
+10120,Garib Rath 120,Jaipur Jn,Amritsar Jn,1260.0,13.0,11:25,01:42
+10026,Duronto Express 026,Varanasi Jn,Chennai Central,889.0,6.0,00.20,11.24
+10118,Humsafar Express 118,Nagpur Jn,Hyderabad Deccan,844.0,8.0,11:10 AM,9:03 PM
+10056,Rajdhani Express 056,Guwahati,Ahmedabad Jn,473.0,4.0,20.40,02.52
+10029,Duronto Express 029,Bengaluru City,Guwahati,385.0,3.0,15.30,19.56
+10215,Jan Shatabdi 215,New Delhi,Jaipur Jn,944.0,8.0,21.15,09.42
+10094,Intercity Express 094,Kanpur Central,Guwahati,178.0,2.0,7:20 AM,9:21 AM
+10047,Intercity Express 047,Pune Jn,Guwahati,1059.0,12.0,06.00,18.01
+10022,Duronto Express 022,Mumbai Central,Ahmedabad Jn,1324.0,10.0,6:45 AM,5:45 AM
+10080,Intercity Express 080,Mumbai Central,Amritsar Jn,473.0,3.0,03.20,10.17
+10027,Garib Rath 027,Pune Jn,Patna Jn,1165.0,12.0,16:50,07:07
+10054,Intercity Express 054,Coimbatore Jn,New Delhi,1332.0,14.0,02:20,20:18
+10103,Garib Rath 103,Bengaluru City,Guwahati,,,2:25 PM,
+10089,Superfast Express 089,Nagpur Jn,Jaipur Jn,,,17.45,
+10076,Sampark Kranti 076,Jaipur Jn,Howrah Jn,452.0,4.0,1:15 PM,9:36 PM
+10096,Garib Rath 096,Howrah Jn,Vijayawada Jn,1555.0,19.0,22:05,02:29
+10202,Humsafar Express 202,Nagpur Jn,Howrah Jn,678.0,6.0,3:25 PM,2:55 AM
+10115,Mail Express 115,Nagpur Jn,Vijayawada Jn,1098.0,9.0,6:40 AM,7:12 PM
+10164,Humsafar Express 164,Ahmedabad Jn,Patna Jn,1339.0,19.0,02.15,03.26
+10099,Garib Rath 099,Jaipur Jn,Mumbai Central,1402.0,19.0,00:55,20:35
+10061,Humsafar Express 061,Surat,New Delhi,444.0,5.0,8:00 AM,3:50 PM
+10170,Humsafar Express 170,Mumbai Central,Vijayawada Jn,811.0,7.0,11.30,21.22
+10078,Superfast Express 078,Kanpur Central,Coimbatore Jn,292.0,2.0,16:00,20:15
+10175,Jan Shatabdi 175,Chennai Central,Vijayawada Jn,983.0,9.0,9:10 AM,7:56 PM
+10181,Sampark Kranti 181,Mumbai Central,Pune Jn,,,3:30 AM,
+10160,Jan Shatabdi 160,Pune Jn,Howrah Jn,708.0,7.0,6:30 AM,2:30 PM
+10035,Mail Express 035,Lucknow NR,Mumbai Central,,,03.25,
+10151,Duronto Express 151,Ahmedabad Jn,Hyderabad Deccan,303.0,2.0,10:40 AM,3:54 PM
+10172,Sampark Kranti 172,Vijayawada Jn,New Delhi,286.0,3.0,9:35 AM,1:43 PM
+10195,Humsafar Express 195,Howrah Jn,Guwahati,539.0,6.0,18:25,02:47
+10057,Rajdhani Express 057,Lucknow NR,Vijayawada Jn,1483.0,13.0,01:40,21:51
+10026,Duronto Express 026,Varanasi Jn,Chennai Central,889.0,6.0,00.20,11.24
+10201,Intercity Express 201,Surat,Varanasi Jn,764.0,5.0,22:15,09:04
+10187,Shatabdi Express 187,Varanasi Jn,New Delhi,1222.0,13.0,9:15 PM,4:29 PM
+10018,Duronto Express 018,Hyderabad Deccan,Ahmedabad Jn,1273.0,20.0,00:35,20:00
+10167,Mail Express 167,SURAT  ,Ahmedabad Jn,919.0,8.0,07.15,21.55
+10208,Intercity Express 208,Coimbatore Jn,Bhopal Jn,1421.0,15.0,1:45 PM,7:32 AM
+10040,Mail Express 040,Guwahati,Nagpur Jn,,5.0,2:15 PM,12:18 AM
+10184,Rajdhani Express 184,Amritsar Jn,Jaipur Jn,1395.0,10.0,12:05 PM,6:11 AM
+10041,Mail Express 041,Pune Jn,Hyderabad Deccan,160.0,1.0,22.45,01.07
+10097,Sampark Kranti 097,Kanpur Central,Pune Jn,273.0,2.0,7:20 PM,11:51 PM
+10062,Mail Express 062,New Delhi,Surat,880.0,12.0,21.00,08.02
+10168,Shatabdi Express 168,Vijayawada Jn,New Delhi,972.0,8.0,05:25,23:21
+10098,Duronto Express 098,Coimbatore Jn,Patna Jn,384.0,4.0,01.20,06.37
+10203,Duronto Express 203,Jaipur Jn,Bhopal Jn,556.0,5.0,19.25,05.34
+10065,Mail Express 065,Lucknow NR,Varanasi Jn,498.0,7.0,02.15,11.38
+10025,Duronto Express 025,Patna Jn,Jaipur Jn,1406.0,18.0,9:25 PM,7:54 PM
+10055,Mail Express 055,Coimbatore Jn,Patna Jn,1314.0,14.0,1:15 PM,3:57 AM
+10192,Humsafar Express 192,Coimbatore Jn,Varanasi Jn,1231.0,15.0,07:35,21:59
+10051,Superfast Express 051,Jaipur Jn,Bhopal Jn,900.0,11.0,12:50,00:37
+10024,Superfast Express 024,SURAT  ,Ahmedabad Jn,1231.0,10.0,06:00,21:05
+10002,Humsafar Express 002,Varanasi Jn,Mumbai Central,537.0,3.0,20.05,03.09
+10046,Shatabdi Express 046,Bengaluru City,Bhopal Jn,1351.0,10.0,2:35 AM,10:06 PM
+10220,Jan Shatabdi 220,Varanasi Jn,Guwahati,221.0,3.0,10:30 AM,1:52 PM
+10136,Sampark Kranti 136,Coimbatore Jn,Howrah Jn,930.0,8.0,9:00 PM,10:55 AM
+10185,Jan Shatabdi 185,Pune Jn,Surat,1091.0,9.0,14.35,08.26
+10193,Sampark Kranti 193,Chennai Central,Ahmedabad Jn,387.0,3.0,8:30 PM,2:51 AM
+10044,Shatabdi Express 044,Varanasi Jn,Nagpur Jn,434.0,4.0,20.00,01.32
+10063,Superfast Express 063,Jaipur Jn,Coimbatore Jn,887.0,6.0,06:30,19:08
+10146,Humsafar Express 146,Mumbai Central,Coimbatore Jn,638.0,5.0,19.15,03.21
+10135,Humsafar Express 135,New Delhi,Pune Jn,524.0,4.0,01:05,09:24
+10177,Sampark Kranti 177,Kanpur Central,Lucknow NR,639.0,6.0,09:50,18:01
+10197,Garib Rath 197,Coimbatore Jn,Guwahati,609.0,8.0,11.50,21.09
+10199,Sampark Kranti 199,Nagpur Jn,Ahmedabad Jn,595.0,6.0,1:15 PM,11:36 PM
+10075,Jan Shatabdi 075,Hyderabad Deccan,Surat,1467.0,20.0,15:05,18:06
+10171,Duronto Express 171,Bhopal Jn,Chennai Central,907.0,13.0,09:10,01:56
+10060,Jan Shatabdi 060,Varanasi Jn,Surat,1435.0,14.0,15:40,08:15
+10105,Jan Shatabdi 105,Varanasi Jn,Coimbatore Jn,1537.0,21.0,03:20,22:43
+10013,Mail Express 013,Patna Jn,Pune Jn,248.0,2.0,1:20 PM,4:05 PM
+10072,Sampark Kranti 072,Amritsar Jn,Nagpur Jn,653.0,6.0,16:50,01:03
+10090,Humsafar Express 090,Lucknow NR,Bhopal Jn,,15.0,12:15,01:01
+10139,Humsafar Express 139,Lucknow NR,Jaipur Jn,1078.0,8.0,2:30 PM,3:09 AM
+10140,Jan Shatabdi 140,Hyderabad Deccan,Lucknow NR,1274.0,12.0,02.05,21.03
+10020,Shatabdi Express 020,Jaipur Jn,Hyderabad Deccan,1248.0,9.0,03.45,19.10
+10058,Sampark Kranti 058,Nagpur Jn,Patna Jn,999.0,8.0,5:35 AM,10:29 PM
+10067,Rajdhani Express 067,Vijayawada Jn,Surat,151.0,1.0,12:15 PM,1:57 PM
+10160,Jan Shatabdi 160,Pune Jn,Howrah Jn,708.0,7.0,6:30 AM,2:30 PM
+10152,Humsafar Express 152,Lucknow NR,Varanasi Jn,849.0,8.0,04.20,14.14
+10064,Garib Rath 064,Amritsar Jn,Nagpur Jn,719.0,5.0,4:40 PM,4:04 AM
+10166,Jan Shatabdi 166,Jaipur Jn,Varanasi Jn,738.0,6.0,10:35 PM,9:20 AM
+10198,Humsafar Express 198,Guwahati,Pune Jn,1456.0,22.0,20:55,00:09
+10116,Duronto Express 116,Chennai Central,Bengaluru City,745.0,12.0,05.30,16.15
+10016,Sampark Kranti 016,Chennai Central,Kanpur Central,1016.0,9.0,9:10 AM,9:58 PM
+10150,Jan Shatabdi 150,Guwahati,Bhopal Jn,1420.0,10.0,06:00,21:19
+10011,Humsafar Express 011,Pune Jn,Bengaluru City,659.0,4.0,13.05,20.16
+10124,Jan Shatabdi 124,Howrah Jn,Bengaluru City,359.0,5.0,2:15 AM,8:28 AM
+10137,Intercity Express 137,Bhopal Jn,Varanasi Jn,925.0,11.0,17.35,06.25
+10200,Humsafar Express 200,Ahmedabad Jn,Nagpur Jn,1158.0,17.0,12.20,07.17
+10037,Duronto Express 037,Kanpur Central,Chennai Central,1060.0,10.0,4:20 PM,7:38 AM
+10123,Mail Express 123,Mumbai Central,Jaipur Jn,999.0,12.0,03:05,16:10
+10005,Sampark Kranti 005,Surat,Patna Jn,792.0,6.0,06.50,17.28
+10218,Sampark Kranti 218,CHENNAI CENTRAL  ,Coimbatore Jn,1090.0,9.0,12.50,00.59
+10179,Duronto Express 179,Chennai Central,Bhopal Jn,353.0,4.0,21.25,03.10
+10131,Superfast Express 131,Chennai Central,Coimbatore Jn,1032.0,10.0,05.30,17.00
+10108,Shatabdi Express 108,Surat,Chennai Central,759.0,7.0,15:40,04:31
+10084,Intercity Express 084,Hyderabad Deccan,Howrah Jn,608.0,4.0,05:45,16:00
+10194,Rajdhani Express 194,Mumbai Central,Nagpur Jn,1271.0,16.0,12.40,08.05
+10023,Jan Shatabdi 023,Vijayawada Jn,Howrah Jn,1367.0,20.0,15.00,16.00
+10082,Garib Rath 082,Guwahati,Jaipur Jn,1133.0,12.0,3:00 PM,4:41 AM
+10053,Sampark Kranti 053,Lucknow NR,Howrah Jn,638.0,4.0,06.00,17.32
+10188,Shatabdi Express 188,Varanasi Jn,Pune Jn,1140.0,12.0,01.40,15.50
+10128,Duronto Express 128,Bhopal Jn,Ahmedabad Jn,273.0,3.0,08.00,11.12
+10093,Jan Shatabdi 093,Chennai Central,Varanasi Jn,313.0,3.0,20:15,01:12
+10014,Duronto Express 014,Jaipur Jn,Varanasi Jn,1277.0,11.0,09.30,01.24
+10217,Sampark Kranti 217,Surat,Bengaluru City,676.0,5.0,11:20 PM,8:17 AM
+10149,Duronto Express 149,Kanpur Central,Jaipur Jn,903.0,7.0,09.15,21.31
+10073,Humsafar Express 073,Jaipur Jn,Coimbatore Jn,1430.0,14.0,9:15 PM,4:33 PM
+10050,Sampark Kranti 050,Kanpur Central,Ahmedabad Jn,970.0,13.0,13.05,00.20
+10021,Jan Shatabdi 021,PATNA JN  ,Kanpur Central,1446.0,14.0,12:50,08:50
+10112,Mail Express 112,Pune Jn,Lucknow NR,1302.0,13.0,12:05 PM,2:42 AM
+10036,Superfast Express 036,PUNE JN  ,Guwahati,708.0,6.0,10:15,18:43
+10071,Mail Express 071,Surat,New Delhi,1441.0,15.0,00.10,20.49
+10121,Sampark Kranti 121,Guwahati,Coimbatore Jn,1030.0,13.0,6:20 AM,1:02 AM
+10030,Jan Shatabdi 030,Jaipur Jn,Nagpur Jn,1508.0,16.0,04:15,00:18
+10169,Jan Shatabdi 169,Hyderabad Deccan,Kanpur Central,895.0,8.0,7:35 PM,8:53 AM
+10070,Garib Rath 070,Howrah Jn,Coimbatore Jn,308.0,3.0,11:15 AM,2:54 PM
+10210,Jan Shatabdi 210,Kanpur Central,New Delhi,221.0,1.0,07:55,11:08
+10155,Jan Shatabdi 155,Surat,Mumbai Central,1087.0,9.0,08.00,02.14
+10127,Jan Shatabdi 127,Bhopal Jn,Ahmedabad Jn,1204.0,10.0,11:35 PM,7:59 PM
+10212,Intercity Express 212,New Delhi,Lucknow NR,1540.0,18.0,05.15,06.09
+10071,Mail Express 071,Surat,New Delhi,1441.0,15.0,00.10,20.49
+10065,Mail Express 065,Lucknow NR,Varanasi Jn,498.0,7.0,02.15,11.38
+10162,Shatabdi Express 162,Nagpur Jn,Guwahati,516.0,4.0,05:50,12:29
+10163,Sampark Kranti 163,Bengaluru City,Lucknow NR,811.0,6.0,3:05 AM,6:10 PM
+10129,Garib Rath 129,Lucknow NR,Kanpur Central,911.0,14.0,11:50,01:42
+10083,Sampark Kranti 083,Kanpur Central,Hyderabad Deccan,780.0,7.0,02.55,15.47
+10161,Intercity Express 161,Coimbatore Jn,Chennai Central,574.0,7.0,02.45,10.34
+10143,Sampark Kranti 143,BENGALURU CITY  ,Kanpur Central,933.0,7.0,21.20,10.11
+10154,Humsafar Express 154,Howrah Jn,Ahmedabad Jn,491.0,4.0,3:40 AM,9:04 AM
+10077,Rajdhani Express 077,Nagpur Jn,Chennai Central,738.0,8.0,05.15,18.11
+10033,Superfast Express 033,New Delhi,Jaipur Jn,888.0,9.0,09:30,01:06
+10174,Humsafar Express 174,Bengaluru City,Pune Jn,1372.0,14.0,12:10,11:12
+10096,Garib Rath 096,Howrah Jn,Vijayawada Jn,1555.0,19.0,22:05,02:29
+10142,Duronto Express 142,Guwahati,Nagpur Jn,707.0,8.0,4:15 PM,12:33 AM
+10153,Garib Rath 153,Mumbai Central,Bhopal Jn,1337.0,11.0,02:05,18:21
+10134,Mail Express 134,Patna Jn,Mumbai Central,1301.0,10.0,07.30,22.33
+10196,Mail Express 196,Hyderabad Deccan,Kanpur Central,1292.0,11.0,4:50 PM,10:31 AM
+10048,Intercity Express 048,Jaipur Jn,Bhopal Jn,1429.0,13.0,19:45,16:03
+10183,Jan Shatabdi 183,Nagpur Jn,Ahmedabad Jn,1598.0,14.0,21:10,14:38
+10010,Humsafar Express 010,Kanpur Central,Hyderabad Deccan,1046.0,15.0,10:40 PM,11:18 AM
+10186,Jan Shatabdi 186,Hyderabad Deccan,Varanasi Jn,1074.0,16.0,11:45,03:32
+10015,Sampark Kranti 015,Bengaluru City,Bhopal Jn,1003.0,11.0,21:45,15:01
+10095,Intercity Express 095,Amritsar Jn,Hyderabad Deccan,557.0,8.0,07.45,18.04
+10017,Rajdhani Express 017,Patna Jn,Chennai Central,853.0,8.0,11.45,22.53
+10178,Superfast Express 178,Amritsar Jn,Pune Jn,885.0,9.0,2:25 AM,2:25 PM
+10086,Duronto Express 086,Bengaluru City,Patna Jn,436.0,3.0,22.55,06.07
+10034,Humsafar Express 034,Ahmedabad Jn,Bengaluru City,744.0,8.0,1:50 AM,1:18 PM
+10158,Garib Rath 158,SURAT  ,Bengaluru City,432.0,4.0,02.10,09.43
+10155,Jan Shatabdi 155,Surat,Mumbai Central,1087.0,9.0,08.00,02.14
+10079,Duronto Express 079,Nagpur Jn,Pune Jn,814.0,9.0,11:15 AM,11:15 PM
+10092,Garib Rath 092,New Delhi,Lucknow NR,,,04.25,
+10132,Sampark Kranti 132,Amritsar Jn,Surat,921.0,7.0,07:15,20:15
+10125,Superfast Express 125,Patna Jn,Howrah Jn,-1.0,14.0,20.25,12.44
+10068,Sampark Kranti 068,Howrah Jn,Jaipur Jn,923.0,8.0,11.35,23.33
+10012,Shatabdi Express 012,Hyderabad Deccan,Mumbai Central,1548.0,19.0,18:25,15:37
+10131,Superfast Express 131,Chennai Central,Coimbatore Jn,1032.0,10.0,05.30,17.00
+10110,Superfast Express 110,Bengaluru City,Pune Jn,376.0,5.0,17.50,22.49
+10109,Shatabdi Express 109,Jaipur Jn,New Delhi,710.0,9.0,3:15 AM,2:28 PM
+10101,Humsafar Express 101,Pune Jn,Nagpur Jn,1020.0,16.0,12.15,01.48
+10136,Sampark Kranti 136,Coimbatore Jn,Howrah Jn,930.0,8.0,9:00 PM,10:55 AM
+10216,Superfast Express 216,Pune Jn,Kanpur Central,311.0,4.0,08:55,13:04
+10019,Jan Shatabdi 019,Jaipur Jn,Vijayawada Jn,1441.0,15.0,11:55 AM,4:28 AM
+10148,Rajdhani Express 148,Amritsar Jn,Bengaluru City,423.0,3.0,5:15 AM,12:44 PM
+10189,Superfast Express 189,Hyderabad Deccan,Kanpur Central,350.0,3.0,06:40,11:35
+10039,Humsafar Express 039,Surat,Howrah Jn,253.0,2.0,06:10,10:34
+10069,Mail Express 069,New Delhi,Bengaluru City,236.0,2.0,18:30,21:48
+10003,Garib Rath 003,Coimbatore Jn,Nagpur Jn,852.0,6.0,03:35,15:33
+10032,Jan Shatabdi 032,Ahmedabad Jn,Howrah Jn,1199.0,9.0,19.35,16.40
+10213,Humsafar Express 213,Chennai Central,Surat,284.0,4.0,02:40,07:27
+10180,Jan Shatabdi 180,Howrah Jn,New Delhi,1355.0,11.0,11:50,03:05
+10106,Mail Express 106,Coimbatore Jn,Mumbai Central,,,6:25 AM,
+10165,Jan Shatabdi 165,Pune Jn,Coimbatore Jn,906.0,6.0,00:40,11:34
+10111,Duronto Express 111,Hyderabad Deccan,Chennai Central,535.0,6.0,17:50,00:17
+10133,Rajdhani Express 133,Guwahati,Howrah Jn,469.0,5.0,11:10 PM,6:17 AM
+10001,Intercity Express 001,New Delhi,Guwahati,535.0,7.0,9:55 PM,6:49 AM
+10059,Humsafar Express 059,Hyderabad Deccan,Vijayawada Jn,,,05.35,
+10006,Humsafar Express 006,Hyderabad Deccan,Mumbai Central,1416.0,19.0,20:25,13:07
+10035,Mail Express 035,Lucknow NR,Mumbai Central,,,03.25,
+10104,Intercity Express 104,Howrah Jn,Amritsar Jn,1475.0,18.0,19.00,17.00
+10130,Intercity Express 130,Jaipur Jn,Bengaluru City,314.0,2.0,4:15 AM,9:33 AM
+10087,Rajdhani Express 087,Patna Jn,Jaipur Jn,1257.0,11.0,00:20,22:33
+10042,Sampark Kranti 042,Pune Jn,Hyderabad Deccan,1163.0,17.0,10:30,07:23
+10107,Shatabdi Express 107,Vijayawada Jn,Hyderabad Deccan,520.0,3.0,08.00,14.42
+10138,Shatabdi Express 138,Chennai Central,Howrah Jn,1038.0,15.0,10:10,22:29
+10122,Jan Shatabdi 122,Hyderabad Deccan,Mumbai Central,1056.0,14.0,11.10,03.52
+10147,Humsafar Express 147,Varanasi Jn,Chennai Central,1396.0,21.0,11:50,11:35
+10126,Shatabdi Express 126,Coimbatore Jn,Surat,1291.0,11.0,23:55,16:06
+10087,Rajdhani Express 087,Patna Jn,Jaipur Jn,1257.0,11.0,00:20,22:33
+10031,Sampark Kranti 031,Nagpur Jn,Surat,1368.0,13.0,6:10 PM,9:31 AM
+10176,Duronto Express 176,Hyderabad Deccan,Bengaluru City,1582.0,14.0,15.30,14.16
+10066,Humsafar Express 066,LUCKNOW NR  ,Varanasi Jn,1493.0,16.0,10:40,03:37
+10204,Superfast Express 204,Ahmedabad Jn,Mumbai Central,271.0,2.0,16:30,19:43
+10206,Duronto Express 206,Howrah Jn,Chennai Central,155.0,1.0,08.20,10.08
+10045,Intercity Express 045,Varanasi Jn,Mumbai Central,1317.0,12.0,14:05,13:46
+10028,Jan Shatabdi 028,Amritsar Jn,Howrah Jn,826.0,6.0,8:00 AM,8:02 PM
+10081,Garib Rath 081,Bengaluru City,Vijayawada Jn,1108.0,16.0,03:15,18:12
+10182,Sampark Kranti 182,Ahmedabad Jn,Pune Jn,800.0,5.0,04.10,16.06
+10114,Sampark Kranti 114,Bhopal Jn,Ahmedabad Jn,1080.0,17.0,02:35,15:57
+10144,Sampark Kranti 144,Guwahati,Nagpur Jn,-1.0,6.0,10:35,17:59
+10205,Shatabdi Express 205,Jaipur Jn,Surat,1111.0,8.0,9:40 AM,10:18 PM
+10008,Garib Rath 008,Varanasi Jn,Surat,1576.0,13.0,05.30,02.51
+10209,Intercity Express 209,Varanasi Jn,Ahmedabad Jn,1127.0,17.0,17.10,14.05
+10159,Sampark Kranti 159,New Delhi,Varanasi Jn,613.0,8.0,20:50,06:54
+10113,Garib Rath 113,Pune Jn,Patna Jn,-1.0,9.0,21.10,13.43
+10156,Sampark Kranti 156,Nagpur Jn,Pune Jn,1269.0,18.0,06:40,21:53
+10191,Mail Express 191,NEW DELHI  ,Bengaluru City,1350.0,11.0,19.40,13.30
+10009,Garib Rath 009,Bhopal Jn,Surat,552.0,4.0,06:15,12:45
+10074,Humsafar Express 074,Jaipur Jn,Pune Jn,431.0,6.0,20.50,04.21
+10145,Rajdhani Express 145,Hyderabad Deccan,Lucknow NR,689.0,5.0,6:45 AM,5:59 PM
+10119,Shatabdi Express 119,Hyderabad Deccan,Pune Jn,481.0,3.0,18.45,01.24
+10190,Duronto Express 190,Nagpur Jn,Kanpur Central,459.0,5.0,5:25 AM,11:37 AM
+10207,Sampark Kranti 207,Pune Jn,Kanpur Central,299.0,2.0,02:40,07:23
+10100,Jan Shatabdi 100,HYDERABAD DECCAN  ,Bhopal Jn,649.0,6.0,11:00 AM,6:44 PM

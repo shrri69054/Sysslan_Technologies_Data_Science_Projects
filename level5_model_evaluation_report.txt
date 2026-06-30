@@ -1,0 +1,17 @@
+
+Level 5: Prediction Model Development - Results
+=================================================
+Features used: ['Distance_km', 'Number_of_Stops']
+Target: Journey_Duration_min
+
+Train/Test Split: 170 train / 43 test records
+
+Model Coefficients:
+  Intercept: 122.417
+  Distance_km: 0.7994
+  Number_of_Stops: -13.9124
+
+Evaluation Metrics on Test Set:
+  MAE  (Mean Absolute Error)      : 85.34 minutes
+  RMSE (Root Mean Squared Error)  : 126.88 minutes
+  R^2  (coefficient of determination): 0.818

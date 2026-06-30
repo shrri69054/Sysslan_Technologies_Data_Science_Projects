@@ -1,0 +1,16 @@
+
+Visual Pattern Analysis Summary
+================================
+Chart 1 (Route Duration): The top routes by average duration tend to involve
+long-distance station pairs, confirming that route choice and distance
+together drive total travel time more than any single stop count.
+
+Chart 2 (Station Traffic): A small number of major stations account for a
+disproportionate share of train traffic, suggesting these act as key hubs
+in the network - useful for prioritizing infrastructure or scheduling focus.
+
+Chart 3 (Distance vs Duration): The scatter plot with regression line shows
+a correlation coefficient of 0.767, confirming a clear positive
+linear relationship: as distance increases, journey duration increases
+proportionally, validating distance as a strong candidate feature for the
+predictive model in Level 5.

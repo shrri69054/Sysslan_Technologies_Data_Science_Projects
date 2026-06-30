@@ -1,0 +1,232 @@
+Train_ID,Train_Name,Source_Station,Destination_Station
+10141,Duronto Express 141,PATNA JN  ,Guwahati
+10091,Shatabdi Express 091,Kanpur Central,Howrah Jn
+10157,Rajdhani Express 157,Ahmedabad Jn,Amritsar Jn
+10088,Superfast Express 088,Lucknow NR,Patna Jn
+10117,Superfast Express 117,Hyderabad Deccan,Ahmedabad Jn
+10007,Garib Rath 007,Bhopal Jn,Mumbai Central
+10219,Jan Shatabdi 219,Bengaluru City,Chennai Central
+10173,Sampark Kranti 173,Howrah Jn,Chennai Central
+10052,Shatabdi Express 052,Howrah Jn,Bengaluru City
+10211,Rajdhani Express 211,Mumbai Central,Chennai Central
+10004,Intercity Express 004,Mumbai Central,Hyderabad Deccan
+10085,Intercity Express 085,Bhopal Jn,Amritsar Jn
+10214,Jan Shatabdi 214,Hyderabad Deccan,Jaipur Jn
+10039,Humsafar Express 039,Surat,Howrah Jn
+10043,Rajdhani Express 043,Vijayawada Jn,Lucknow NR
+10038,Shatabdi Express 038,Vijayawada Jn,Lucknow NR
+10049,Superfast Express 049,Hyderabad Deccan,Guwahati
+10102,Rajdhani Express 102,Nagpur Jn,New Delhi
+10120,Garib Rath 120,Jaipur Jn,Amritsar Jn
+10026,Duronto Express 026,Varanasi Jn,Chennai Central
+10118,Humsafar Express 118,Nagpur Jn,Hyderabad Deccan
+10056,Rajdhani Express 056,Guwahati,Ahmedabad Jn
+10029,Duronto Express 029,Bengaluru City,Guwahati
+10215,Jan Shatabdi 215,New Delhi,Jaipur Jn
+10094,Intercity Express 094,Kanpur Central,Guwahati
+10047,Intercity Express 047,Pune Jn,Guwahati
+10022,Duronto Express 022,Mumbai Central,Ahmedabad Jn
+10080,Intercity Express 080,Mumbai Central,Amritsar Jn
+10027,Garib Rath 027,Pune Jn,Patna Jn
+10054,Intercity Express 054,Coimbatore Jn,New Delhi
+10103,Garib Rath 103,Bengaluru City,Guwahati
+10089,Superfast Express 089,Nagpur Jn,Jaipur Jn
+10076,Sampark Kranti 076,Jaipur Jn,Howrah Jn
+10096,Garib Rath 096,Howrah Jn,Vijayawada Jn
+10202,Humsafar Express 202,Nagpur Jn,Howrah Jn
+10115,Mail Express 115,Nagpur Jn,Vijayawada Jn
+10164,Humsafar Express 164,Ahmedabad Jn,Patna Jn
+10099,Garib Rath 099,Jaipur Jn,Mumbai Central
+10061,Humsafar Express 061,Surat,New Delhi
+10170,Humsafar Express 170,Mumbai Central,Vijayawada Jn
+10078,Superfast Express 078,Kanpur Central,Coimbatore Jn
+10175,Jan Shatabdi 175,Chennai Central,Vijayawada Jn
+10181,Sampark Kranti 181,Mumbai Central,Pune Jn
+10160,Jan Shatabdi 160,Pune Jn,Howrah Jn
+10035,Mail Express 035,Lucknow NR,Mumbai Central
+10151,Duronto Express 151,Ahmedabad Jn,Hyderabad Deccan
+10172,Sampark Kranti 172,Vijayawada Jn,New Delhi
+10195,Humsafar Express 195,Howrah Jn,Guwahati
+10057,Rajdhani Express 057,Lucknow NR,Vijayawada Jn
+10026,Duronto Express 026,Varanasi Jn,Chennai Central
+10201,Intercity Express 201,Surat,Varanasi Jn
+10187,Shatabdi Express 187,Varanasi Jn,New Delhi
+10018,Duronto Express 018,Hyderabad Deccan,Ahmedabad Jn
+10167,Mail Express 167,SURAT  ,Ahmedabad Jn
+10208,Intercity Express 208,Coimbatore Jn,Bhopal Jn
+10040,Mail Express 040,Guwahati,Nagpur Jn
+10184,Rajdhani Express 184,Amritsar Jn,Jaipur Jn
+10041,Mail Express 041,Pune Jn,Hyderabad Deccan
+10097,Sampark Kranti 097,Kanpur Central,Pune Jn
+10062,Mail Express 062,New Delhi,Surat
+10168,Shatabdi Express 168,Vijayawada Jn,New Delhi
+10098,Duronto Express 098,Coimbatore Jn,Patna Jn
+10203,Duronto Express 203,Jaipur Jn,Bhopal Jn
+10065,Mail Express 065,Lucknow NR,Varanasi Jn
+10025,Duronto Express 025,Patna Jn,Jaipur Jn
+10055,Mail Express 055,Coimbatore Jn,Patna Jn
+10192,Humsafar Express 192,Coimbatore Jn,Varanasi Jn
+10051,Superfast Express 051,Jaipur Jn,Bhopal Jn
+10024,Superfast Express 024,SURAT  ,Ahmedabad Jn
+10002,Humsafar Express 002,Varanasi Jn,Mumbai Central
+10046,Shatabdi Express 046,Bengaluru City,Bhopal Jn
+10220,Jan Shatabdi 220,Varanasi Jn,Guwahati
+10136,Sampark Kranti 136,Coimbatore Jn,Howrah Jn
+10185,Jan Shatabdi 185,Pune Jn,Surat
+10193,Sampark Kranti 193,Chennai Central,Ahmedabad Jn
+10044,Shatabdi Express 044,Varanasi Jn,Nagpur Jn
+10063,Superfast Express 063,Jaipur Jn,Coimbatore Jn
+10146,Humsafar Express 146,Mumbai Central,Coimbatore Jn
+10135,Humsafar Express 135,New Delhi,Pune Jn
+10177,Sampark Kranti 177,Kanpur Central,Lucknow NR
+10197,Garib Rath 197,Coimbatore Jn,Guwahati
+10199,Sampark Kranti 199,Nagpur Jn,Ahmedabad Jn
+10075,Jan Shatabdi 075,Hyderabad Deccan,Surat
+10171,Duronto Express 171,Bhopal Jn,Chennai Central
+10060,Jan Shatabdi 060,Varanasi Jn,Surat
+10105,Jan Shatabdi 105,Varanasi Jn,Coimbatore Jn
+10013,Mail Express 013,Patna Jn,Pune Jn
+10072,Sampark Kranti 072,Amritsar Jn,Nagpur Jn
+10090,Humsafar Express 090,Lucknow NR,Bhopal Jn
+10139,Humsafar Express 139,Lucknow NR,Jaipur Jn
+10140,Jan Shatabdi 140,Hyderabad Deccan,Lucknow NR
+10020,Shatabdi Express 020,Jaipur Jn,Hyderabad Deccan
+10058,Sampark Kranti 058,Nagpur Jn,Patna Jn
+10067,Rajdhani Express 067,Vijayawada Jn,Surat
+10160,Jan Shatabdi 160,Pune Jn,Howrah Jn
+10152,Humsafar Express 152,Lucknow NR,Varanasi Jn
+10064,Garib Rath 064,Amritsar Jn,Nagpur Jn
+10166,Jan Shatabdi 166,Jaipur Jn,Varanasi Jn
+10198,Humsafar Express 198,Guwahati,Pune Jn
+10116,Duronto Express 116,Chennai Central,Bengaluru City
+10016,Sampark Kranti 016,Chennai Central,Kanpur Central
+10150,Jan Shatabdi 150,Guwahati,Bhopal Jn
+10011,Humsafar Express 011,Pune Jn,Bengaluru City
+10124,Jan Shatabdi 124,Howrah Jn,Bengaluru City
+10137,Intercity Express 137,Bhopal Jn,Varanasi Jn
+10200,Humsafar Express 200,Ahmedabad Jn,Nagpur Jn
+10037,Duronto Express 037,Kanpur Central,Chennai Central
+10123,Mail Express 123,Mumbai Central,Jaipur Jn
+10005,Sampark Kranti 005,Surat,Patna Jn
+10218,Sampark Kranti 218,CHENNAI CENTRAL  ,Coimbatore Jn
+10179,Duronto Express 179,Chennai Central,Bhopal Jn
+10131,Superfast Express 131,Chennai Central,Coimbatore Jn
+10108,Shatabdi Express 108,Surat,Chennai Central
+10084,Intercity Express 084,Hyderabad Deccan,Howrah Jn
+10194,Rajdhani Express 194,Mumbai Central,Nagpur Jn
+10023,Jan Shatabdi 023,Vijayawada Jn,Howrah Jn
+10082,Garib Rath 082,Guwahati,Jaipur Jn
+10053,Sampark Kranti 053,Lucknow NR,Howrah Jn
+10188,Shatabdi Express 188,Varanasi Jn,Pune Jn
+10128,Duronto Express 128,Bhopal Jn,Ahmedabad Jn
+10093,Jan Shatabdi 093,Chennai Central,Varanasi Jn
+10014,Duronto Express 014,Jaipur Jn,Varanasi Jn
+10217,Sampark Kranti 217,Surat,Bengaluru City
+10149,Duronto Express 149,Kanpur Central,Jaipur Jn
+10073,Humsafar Express 073,Jaipur Jn,Coimbatore Jn
+10050,Sampark Kranti 050,Kanpur Central,Ahmedabad Jn
+10021,Jan Shatabdi 021,PATNA JN  ,Kanpur Central
+10112,Mail Express 112,Pune Jn,Lucknow NR
+10036,Superfast Express 036,PUNE JN  ,Guwahati
+10071,Mail Express 071,Surat,New Delhi
+10121,Sampark Kranti 121,Guwahati,Coimbatore Jn
+10030,Jan Shatabdi 030,Jaipur Jn,Nagpur Jn
+10169,Jan Shatabdi 169,Hyderabad Deccan,Kanpur Central
+10070,Garib Rath 070,Howrah Jn,Coimbatore Jn
+10210,Jan Shatabdi 210,Kanpur Central,New Delhi
+10155,Jan Shatabdi 155,Surat,Mumbai Central
+10127,Jan Shatabdi 127,Bhopal Jn,Ahmedabad Jn
+10212,Intercity Express 212,New Delhi,Lucknow NR
+10071,Mail Express 071,Surat,New Delhi
+10065,Mail Express 065,Lucknow NR,Varanasi Jn
+10162,Shatabdi Express 162,Nagpur Jn,Guwahati
+10163,Sampark Kranti 163,Bengaluru City,Lucknow NR
+10129,Garib Rath 129,Lucknow NR,Kanpur Central
+10083,Sampark Kranti 083,Kanpur Central,Hyderabad Deccan
+10161,Intercity Express 161,Coimbatore Jn,Chennai Central
+10143,Sampark Kranti 143,BENGALURU CITY  ,Kanpur Central
+10154,Humsafar Express 154,Howrah Jn,Ahmedabad Jn
+10077,Rajdhani Express 077,Nagpur Jn,Chennai Central
+10033,Superfast Express 033,New Delhi,Jaipur Jn
+10174,Humsafar Express 174,Bengaluru City,Pune Jn
+10096,Garib Rath 096,Howrah Jn,Vijayawada Jn
+10142,Duronto Express 142,Guwahati,Nagpur Jn
+10153,Garib Rath 153,Mumbai Central,Bhopal Jn
+10134,Mail Express 134,Patna Jn,Mumbai Central
+10196,Mail Express 196,Hyderabad Deccan,Kanpur Central
+10048,Intercity Express 048,Jaipur Jn,Bhopal Jn
+10183,Jan Shatabdi 183,Nagpur Jn,Ahmedabad Jn
+10010,Humsafar Express 010,Kanpur Central,Hyderabad Deccan
+10186,Jan Shatabdi 186,Hyderabad Deccan,Varanasi Jn
+10015,Sampark Kranti 015,Bengaluru City,Bhopal Jn
+10095,Intercity Express 095,Amritsar Jn,Hyderabad Deccan
+10017,Rajdhani Express 017,Patna Jn,Chennai Central
+10178,Superfast Express 178,Amritsar Jn,Pune Jn
+10086,Duronto Express 086,Bengaluru City,Patna Jn
+10034,Humsafar Express 034,Ahmedabad Jn,Bengaluru City
+10158,Garib Rath 158,SURAT  ,Bengaluru City
+10155,Jan Shatabdi 155,Surat,Mumbai Central
+10079,Duronto Express 079,Nagpur Jn,Pune Jn
+10092,Garib Rath 092,New Delhi,Lucknow NR
+10132,Sampark Kranti 132,Amritsar Jn,Surat
+10125,Superfast Express 125,Patna Jn,Howrah Jn
+10068,Sampark Kranti 068,Howrah Jn,Jaipur Jn
+10012,Shatabdi Express 012,Hyderabad Deccan,Mumbai Central
+10131,Superfast Express 131,Chennai Central,Coimbatore Jn
+10110,Superfast Express 110,Bengaluru City,Pune Jn
+10109,Shatabdi Express 109,Jaipur Jn,New Delhi
+10101,Humsafar Express 101,Pune Jn,Nagpur Jn
+10136,Sampark Kranti 136,Coimbatore Jn,Howrah Jn
+10216,Superfast Express 216,Pune Jn,Kanpur Central
+10019,Jan Shatabdi 019,Jaipur Jn,Vijayawada Jn
+10148,Rajdhani Express 148,Amritsar Jn,Bengaluru City
+10189,Superfast Express 189,Hyderabad Deccan,Kanpur Central
+10039,Humsafar Express 039,Surat,Howrah Jn
+10069,Mail Express 069,New Delhi,Bengaluru City
+10003,Garib Rath 003,Coimbatore Jn,Nagpur Jn
+10032,Jan Shatabdi 032,Ahmedabad Jn,Howrah Jn
+10213,Humsafar Express 213,Chennai Central,Surat
+10180,Jan Shatabdi 180,Howrah Jn,New Delhi
+10106,Mail Express 106,Coimbatore Jn,Mumbai Central
+10165,Jan Shatabdi 165,Pune Jn,Coimbatore Jn
+10111,Duronto Express 111,Hyderabad Deccan,Chennai Central
+10133,Rajdhani Express 133,Guwahati,Howrah Jn
+10001,Intercity Express 001,New Delhi,Guwahati
+10059,Humsafar Express 059,Hyderabad Deccan,Vijayawada Jn
+10006,Humsafar Express 006,Hyderabad Deccan,Mumbai Central
+10035,Mail Express 035,Lucknow NR,Mumbai Central
+10104,Intercity Express 104,Howrah Jn,Amritsar Jn
+10130,Intercity Express 130,Jaipur Jn,Bengaluru City
+10087,Rajdhani Express 087,Patna Jn,Jaipur Jn
+10042,Sampark Kranti 042,Pune Jn,Hyderabad Deccan
+10107,Shatabdi Express 107,Vijayawada Jn,Hyderabad Deccan
+10138,Shatabdi Express 138,Chennai Central,Howrah Jn
+10122,Jan Shatabdi 122,Hyderabad Deccan,Mumbai Central
+10147,Humsafar Express 147,Varanasi Jn,Chennai Central
+10126,Shatabdi Express 126,Coimbatore Jn,Surat
+10087,Rajdhani Express 087,Patna Jn,Jaipur Jn
+10031,Sampark Kranti 031,Nagpur Jn,Surat
+10176,Duronto Express 176,Hyderabad Deccan,Bengaluru City
+10066,Humsafar Express 066,LUCKNOW NR  ,Varanasi Jn
+10204,Superfast Express 204,Ahmedabad Jn,Mumbai Central
+10206,Duronto Express 206,Howrah Jn,Chennai Central
+10045,Intercity Express 045,Varanasi Jn,Mumbai Central
+10028,Jan Shatabdi 028,Amritsar Jn,Howrah Jn
+10081,Garib Rath 081,Bengaluru City,Vijayawada Jn
+10182,Sampark Kranti 182,Ahmedabad Jn,Pune Jn
+10114,Sampark Kranti 114,Bhopal Jn,Ahmedabad Jn
+10144,Sampark Kranti 144,Guwahati,Nagpur Jn
+10205,Shatabdi Express 205,Jaipur Jn,Surat
+10008,Garib Rath 008,Varanasi Jn,Surat
+10209,Intercity Express 209,Varanasi Jn,Ahmedabad Jn
+10159,Sampark Kranti 159,New Delhi,Varanasi Jn
+10113,Garib Rath 113,Pune Jn,Patna Jn
+10156,Sampark Kranti 156,Nagpur Jn,Pune Jn
+10191,Mail Express 191,NEW DELHI  ,Bengaluru City
+10009,Garib Rath 009,Bhopal Jn,Surat
+10074,Humsafar Express 074,Jaipur Jn,Pune Jn
+10145,Rajdhani Express 145,Hyderabad Deccan,Lucknow NR
+10119,Shatabdi Express 119,Hyderabad Deccan,Pune Jn
+10190,Duronto Express 190,Nagpur Jn,Kanpur Central
+10207,Sampark Kranti 207,Pune Jn,Kanpur Central
+10100,Jan Shatabdi 100,HYDERABAD DECCAN  ,Bhopal Jn

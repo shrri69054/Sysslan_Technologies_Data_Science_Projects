@@ -1,0 +1,17 @@
+
+Key Exploratory Insights
+=========================
+1. Correlation between distance and journey duration: 0.767
+   -> Strong positive relationship,
+      indicating distance is a strong predictor of journey time.
+
+2. Busiest station (highest combined source+destination traffic): Hyderabad Deccan
+   (29 train appearances)
+
+3. Route with the longest average journey duration: Kanpur Central -> Howrah Jn
+   (avg 1409.0 minutes)
+
+4. Average implied train speed across the dataset: 98.0 km/h
+
+5. Total unique routes analyzed: 172
+6. Total unique stations involved: 20
